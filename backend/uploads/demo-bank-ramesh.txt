@@ -1,0 +1,8 @@
+GOVERNMENT SOLAR SCHEME APPLICATION - SAMPLE DEMO DOCUMENT
+=========================================================
+Document: Bank Passbook Copy
+Applicant: Ramesh Kumar Patel
+Application Reference: SOLAR-2026-104281
+Village/District: Karamsad, Anand
+Generated on: 2026-12-05T12:37:18.381Z
+Note: Sample placeholder document created for prototype verification.

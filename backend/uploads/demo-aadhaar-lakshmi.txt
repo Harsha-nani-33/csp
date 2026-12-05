@@ -1,0 +1,8 @@
+GOVERNMENT SOLAR SCHEME APPLICATION - SAMPLE DEMO DOCUMENT
+=========================================================
+Document: Identity Proof (Aadhaar)
+Applicant: Lakshmi Devi Yadav
+Application Reference: SOLAR-2026-318502
+Village/District: Pimpalgaon Baswant, Nashik
+Generated on: 2026-12-05T12:37:18.394Z
+Note: Sample placeholder document created for prototype verification.

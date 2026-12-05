@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="55%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="fieldGrad1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+    <linearGradient id="fieldGrad2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Background -->
+  <rect width="800" height="560" rx="28" fill="url(#skyGrad)"/>
+
+  <!-- Warm Sun & Rays -->
+  <circle cx="650" cy="110" r="92" fill="#FEF08A" opacity="0.5"/>
+  <circle cx="650" cy="110" r="66" fill="#FDE047" opacity="0.7"/>
+  <circle cx="650" cy="110" r="46" fill="url(#sunGrad)"/>
+
+  <!-- Soft Clouds -->
+  <g fill="#FFFFFF" opacity="0.85">
+    <ellipse cx="140" cy="95" rx="52" ry="22"/>
+    <ellipse cx="172" cy="86" rx="34" ry="20"/>
+    <ellipse cx="112" cy="98" rx="28" ry="16"/>
+    <ellipse cx="420" cy="72" rx="44" ry="18"/>
+    <ellipse cx="450" cy="65" rx="28" ry="16"/>
+  </g>
+
+  <!-- Distant Village Hills & Trees -->
+  <path d="M0 320 Q180 255 380 305 T800 285 L800 560 L0 560 Z" fill="#86EFAC"/>
+  <path d="M0 355 Q240 310 500 350 T800 330 L800 560 L0 560 Z" fill="url(#fieldGrad1)"/>
+
+  <!-- Village Cottages in Background -->
+  <g transform="translate(80,275)">
+    <rect x="0" y="22" width="58" height="36" rx="3" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+    <polygon points="-6,24 29,2 64,24" fill="#B45309"/>
+    <rect x="22" y="36" width="14" height="22" rx="2" fill="#92400E"/>
+    <rect x="40" y="32" width="10" height="10" rx="1" fill="#BAE6FD"/>
+  </g>
+  <g transform="translate(154,282)">
+    <rect x="0" y="20" width="46" height="30" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+    <polygon points="-5,22 23,4 51,22" fill="#DC2626" opacity="0.85"/>
+    <rect x="17" y="33" width="11" height="17" rx="1.5" fill="#78350F"/>
+  </g>
+
+  <!-- Trees -->
+  <g transform="translate(46,272)">
+    <rect x="11" y="34" width="6" height="24" fill="#78350F"/>
+    <circle cx="14" cy="24" r="18" fill="#15803D"/>
+    <circle cx="6" cy="30" r="12" fill="#16A34A"/>
+    <circle cx="23" cy="29" r="12" fill="#22C55E"/>
+  </g>
+  <g transform="translate(712,262)">
+    <rect x="13" y="38" width="7" height="26" fill="#78350F"/>
+    <circle cx="16" cy="25" r="21" fill="#15803D"/>
+    <circle cx="7" cy="32" r="13" fill="#16A34A"/>
+    <circle cx="26" cy="31" r="13" fill="#22C55E"/>
+  </g>
+
+  <!-- Foreground Lush Agricultural Field -->
+  <path d="M0 400 Q260 365 520 398 T800 382 L800 560 L0 560 Z" fill="url(#fieldGrad2)"/>
+
+  <!-- Crop Furrows & Sprouts -->
+  <g stroke="#86EFAC" stroke-width="3" stroke-linecap="round" opacity="0.65">
+    <path d="M20 450 Q160 432 320 448"/>
+    <path d="M10 490 Q180 470 360 492"/>
+    <path d="M40 530 Q220 510 420 532"/>
+  </g>
+  <g fill="#BBF7D0">
+    <circle cx="70" cy="442" r="4"/><circle cx="120" cy="439" r="4"/><circle cx="170" cy="437" r="4"/>
+    <circle cx="90" cy="482" r="4.5"/><circle cx="145" cy="479" r="4.5"/><circle cx="205" cy="478" r="4.5"/>
+    <circle cx="115" cy="522" r="5"/><circle cx="175" cy="519" r="5"/><circle cx="240" cy="518" r="5"/>
+  </g>
+
+  <!-- Solar Panel Array 1 (Large Foreground Right) -->
+  <g transform="translate(420,275)">
+    <!-- Support Pillars -->
+    <rect x="38" y="95" width="12" height="72" rx="3" fill="#64748B"/>
+    <rect x="165" y="95" width="12" height="72" rx="3" fill="#64748B"/>
+    <rect x="26" y="162" width="36" height="8" rx="3" fill="#475569"/>
+    <rect x="153" y="162" width="36" height="8" rx="3" fill="#475569"/>
+
+    <!-- Tilted Solar Panel Frame -->
+    <polygon points="0,95 45,10 245,10 205,95" fill="#E2E8F0" stroke="#94A3B8" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="8,89 49,17 236,17 199,89" fill="url(#panelGrad)"/>
+
+    <!-- Solar Cell Grid Lines -->
+    <g stroke="#38BDF8" stroke-width="1.4" opacity="0.7">
+      <line x1="56" y1="17" x2="16" y2="89"/>
+      <line x1="101" y1="17" x2="61" y2="89"/>
+      <line x1="146" y1="17" x2="106" y2="89"/>
+      <line x1="191" y1="17" x2="151" y2="89"/>
+      <line x1="35" y1="41" x2="224" y2="41"/>
+      <line x1="22" y1="65" x2="211" y2="65"/>
+    </g>
+    <!-- Sunlight Glint -->
+    <polygon points="65,20 115,20 90,85 45,85" fill="#FFFFFF" opacity="0.12"/>
+  </g>
+
+  <!-- Solar Panel Array 2 (Midground) -->
+  <g transform="translate(595,245) scale(0.72)">
+    <rect x="38" y="95" width="12" height="68" rx="3" fill="#64748B"/>
+    <rect x="165" y="95" width="12" height="68" rx="3" fill="#64748B"/>
+    <polygon points="0,95 45,10 245,10 205,95" fill="#E2E8F0" stroke="#94A3B8" stroke-width="4"/>
+    <polygon points="8,89 49,17 236,17 199,89" fill="url(#panelGrad)"/>
+    <g stroke="#38BDF8" stroke-width="1.5" opacity="0.65">
+      <line x1="101" y1="17" x2="61" y2="89"/>
+      <line x1="146" y1="17" x2="106" y2="89"/>
+      <line x1="35" y1="41" x2="224" y2="41"/>
+      <line x1="22" y1="65" x2="211" y2="65"/>
+    </g>
+  </g>
+
+  <!-- Proud Indian Farmer Standing Near Solar Panels -->
+  <g transform="translate(230,192)">
+    <!-- Shadow -->
+    <ellipse cx="75" cy="272" rx="48" ry="11" fill="#14532D" opacity="0.35"/>
+
+    <!-- Legs / Dhoti -->
+    <rect x="46" y="180" width="24" height="82" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="78" y="180" width="24" height="82" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Sandals -->
+    <ellipse cx="58" cy="265" rx="15" ry="6" fill="#78350F"/>
+    <ellipse cx="90" cy="265" rx="15" ry="6" fill="#78350F"/>
+
+    <!-- Kurta / White Shirt -->
+    <path d="M36 98 C36 84 112 84 112 98 L118 188 C118 194 112 198 106 198 L42 198 C36 198 30 194 30 188 Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <!-- Green Vest / Scarf -->
+    <path d="M52 88 L64 88 L68 188 L48 188 Z" fill="#15803D"/>
+    <path d="M84 88 L96 88 L100 188 L80 188 Z" fill="#15803D"/>
+
+    <!-- Left Arm (Holding Tablet / Solar Monitor) -->
+    <path d="M34 102 L14 148 L36 156 L48 124" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="34" cy="154" r="9" fill="#D97706"/>
+    <!-- Green Monitoring Tablet -->
+    <rect x="18" y="138" width="38" height="28" rx="4" fill="#0F172A" stroke="#16A34A" stroke-width="2"/>
+    <rect x="22" y="142" width="30" height="18" rx="2" fill="#DCFCE7"/>
+    <path d="M25 155 L32 149 L38 152 L48 144" stroke="#15803D" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Right Arm (Gesturing Toward Solar Panels) -->
+    <path d="M112 102 L154 128 L146 142 L106 122" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="154" cy="134" r="9" fill="#D97706"/>
+
+    <!-- Neck & Head -->
+    <rect x="65" y="70" width="18" height="22" rx="6" fill="#C26D27"/>
+    <circle cx="74" cy="54" r="24" fill="#D97706"/>
+    <!-- Friendly Smile & Mustache -->
+    <path d="M62 60 Q74 68 86 60" stroke="#78350F" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M65 56 Q74 52 83 56" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="65" cy="48" r="2.6" fill="#1E293B"/>
+    <circle cx="83" cy="48" r="2.6" fill="#1E293B"/>
+
+    <!-- Traditional Turban (Safa) in Bright Saffron/Yellow-Gold -->
+    <path d="M46 46 C46 18 102 18 102 46 C94 38 54 38 46 46 Z" fill="#FACC15" stroke="#CA8A04" stroke-width="2"/>
+    <path d="M48 39 Q74 26 100 39" stroke="#EAB308" stroke-width="4" stroke-linecap="round"/>
+    <path d="M52 31 Q74 20 96 31" stroke="#FEF08A" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating Energy Badge -->
+  <g transform="translate(46,40)">
+    <rect width="208" height="58" rx="14" fill="#FFFFFF" opacity="0.94" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="30" cy="29" r="16" fill="#DCFCE7"/>
+    <path d="M32 19 L23 30 H30 L28 39 L37 28 H30 Z" fill="#15803D"/>
+    <text x="56" y="25" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#166534">CLEAN SOLAR POWER</text>
+    <text x="56" y="42" font-family="system-ui, sans-serif" font-size="11" fill="#475569">Up to 60% Subsidy Support</text>
+  </g>
+</svg>
